@@ -50,7 +50,7 @@ export default async function RootLayout({
       <body className={`${baloo.variable} ${nunito.variable} min-h-dvh font-body antialiased`}>
         <script nonce={nonce} dangerouslySetInnerHTML={{ __html: themeScript }} />
         <FloatingShapes />
-        <header className="sticky top-0 z-40 border-b-2 border-line bg-bg/85 backdrop-blur">
+        <header className="sticky top-0 z-40 border-b-2 border-line bg-bg">
           <div className="mx-auto flex max-w-5xl items-center justify-between pb-3 pl-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))] pt-[calc(0.75rem+env(safe-area-inset-top))]">
             <Link href="/" className="flex items-center gap-2">
               <LogoMark />
